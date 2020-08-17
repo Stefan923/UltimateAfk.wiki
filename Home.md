@@ -7,5 +7,5 @@ UltimateAfk is a plugin for Spigot servers that implements the AFK status and le
 
 ## Wiki Pages
 
-Commands & Permissions: [click](https://github.com/Stefan923/UltimateAfk/wiki/Commands-&-Permissions)
-PlaceholderAPI Placeholders: [click](https://github.com/Stefan923/UltimateAfk/wiki/PlaceholderAPI-Placeholders)
+ * Commands & Permissions: [click](https://github.com/Stefan923/UltimateAfk/wiki/Commands-&-Permissions)
+ * PlaceholderAPI Placeholders: [click](https://github.com/Stefan923/UltimateAfk/wiki/PlaceholderAPI-Placeholders)
