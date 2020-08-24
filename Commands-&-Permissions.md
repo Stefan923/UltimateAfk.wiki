@@ -1,4 +1,4 @@
-# SuperCore Commands
+# UltimateAFK Commands
 
 Here are a list of UltimateAfk commands that you can use after installing the plugin.
 
